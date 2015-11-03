@@ -206,7 +206,7 @@ Lastly, a pygments theme can be provided for code highlighting.  A couple of twe
 
 - [x] Provide smart em and bold (think Github Flavored Markdown) on either `*` or `_` and not on the other.  This way it can be easy to get smart functionality and mid word functionality.  This should be similar to how Python Markdown functions by default.
 
-- [ ] There may not be any other extensions that would be needed, but look into or develop more Python Markdown extensions as necessary.
+- [x] There may not be any other extensions that would be needed, but look into or develop more Python Markdown extensions as necessary.
 
 - [ ] API
     - [x] Provide a call to generate a popup. It should allow for the disable of markdown, provide access to the parameters of the underlying Sublime popup call.  It should allow for the overriding of the CSS and the appending of additional CSS.
