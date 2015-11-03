@@ -165,14 +165,14 @@ Lastly, a pygments theme can be provided for code highlighting.  A couple of twe
 
 # Plans
 
-- [ ] Markdown parsing can be bypassed via the API call if a call needs to use straight HTML and for whatever reason the HTML doesn't pass well through the Markdown parser.
+- [x] Markdown parsing can be bypassed via the API call if a call needs to use straight HTML and for whatever reason the HTML doesn't pass well through the Markdown parser.
 
 - [ ] Support and style as much HTML as reasonable; things like tables Sublime doesn't support.  Sublime already supports p, br, a, b, u, i, a, h1..h6, big, tt, div, ul, ol, img.
-    - [ ] General styling for already supported tags if needed.
-    - [ ] style to work correctly hr.
-    - [ ] style blockquotes to work correctly.
-    - [ ] As pre and code isn't really supported, come up with a way to format markdown code to look as if it does.
-    - [ ] style dl, dt, dd to work correctly.
+    - [x] General styling for already supported tags if needed.
+    - [x] style to work correctly hr.
+    - [x] style blockquotes to work correctly.
+    - [x] As pre and code isn't really supported, come up with a way to format markdown code to look as if it does.
+    - [x] style dl, dt, dd to work correctly.
     - [ ] Look into possibly other tags and markdown support
 
 - [ ] Cache CSS for up to X stylesheets and for T amount of time
@@ -186,25 +186,30 @@ Lastly, a pygments theme can be provided for code highlighting.  A couple of twe
     - [ ] Debug
 
 - [ ] Loading CSS themes
-    - [ ] If a plugin directly provides CSS via the API call, it will be used instead of loading any others.
-    - [ ] Plugins can append additional CSS via the API call.
-    - [ ] Themes will be first check for mappings and apply a theme mapping if available.
+    - [x] If a plugin directly provides CSS via the API call, it will be used instead of loading any others.
+    - [x] Plugins can append additional CSS via the API call.
+    - [x] Themes will be first check for mappings and apply a theme mapping if available.
     - [ ] If mapping css load fails, it will fallback to default color detection of current theme and apply the appropriate dark or light theme.
     - [ ] If no mapping is defined, it will detect brightness of theme and select a preset dark or light tooltip theme.
     - [ ] If an override default dark or light theme is provided, it will attempt to use it instead, but if it fails, it will fallback to the defaults.
     - [ ] If loading of defaults fail, no theme will be provided.
 
-- [ ] Provide basic ling detection (think Github Flavored Markdown).
+- [x] Provide basic ling detection (think Github Flavored Markdown).
 
-- [ ] Enable admonitions extension
+- [x] Enable admonitions extension
 
-- [ ] Enable attribute lists extension
+- [x] Enable attribute lists extension
 
-- [ ] Enable description list extension
+- [x] Enable description list extension
 
-- [ ] Provide inline code highlighting and nestable fenced block code highlighting.
+- [x] Provide inline code highlighting and nestable fenced block code highlighting.
 
-- [ ] Provide smart em and bold (think Github Flavored Markdown) on either `*` or `_` and not on the other.  This way it can be easy to get smart functionality and mid word functionality.  This should be similar to how Python Markdown functions by default.
+- [x] Provide smart em and bold (think Github Flavored Markdown) on either `*` or `_` and not on the other.  This way it can be easy to get smart functionality and mid word functionality.  This should be similar to how Python Markdown functions by default.
 
 - [ ] There may not be any other extensions that would be needed, but look into or develop more Python Markdown extensions as necessary.
+
+- [ ] API
+    - [x] Provide a call to generate a popup. It should allow for the disable of markdown, provide access to the parameters of the underlying Sublime popup call.  It should allow for the overriding of the CSS and the appending of additional CSS.
+    - [x] Call to get css: comments striped, carriage returns removed, etc.
+    - [ ] Call to clear the cache.
    
