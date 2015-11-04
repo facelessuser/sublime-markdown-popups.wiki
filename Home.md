@@ -167,32 +167,32 @@ Lastly, a pygments theme can be provided for code highlighting.  A couple of twe
 
 - [x] Markdown parsing can be bypassed via the API call if a call needs to use straight HTML and for whatever reason the HTML doesn't pass well through the Markdown parser.
 
-- [ ] Support and style as much HTML as reasonable; things like tables Sublime doesn't support.  Sublime already supports p, br, a, b, u, i, a, h1..h6, big, tt, div, ul, ol, img.
+- [x] Support and style as much HTML as reasonable; things like tables Sublime doesn't support.  Sublime already supports p, br, a, b, u, i, a, h1..h6, big, tt, div, ul, ol, img.
     - [x] General styling for already supported tags if needed.
     - [x] style to work correctly hr.
     - [x] style blockquotes to work correctly.
     - [x] As pre and code isn't really supported, come up with a way to format markdown code to look as if it does.
     - [x] style dl, dt, dd to work correctly.
-    - [ ] Look into possibly other tags and markdown support
+    - [x] Look into possibly other tags and markdown support
 
-- [ ] Cache CSS for up to X stylesheets and for T amount of time
-- [ ] Cache brightness detection for schemes for X stylesheets and for T amount of time
+- [x] Cache CSS for up to X stylesheets and for T amount of time
+- [x] Cache brightness detection for schemes for X stylesheets and for T amount of time
 
-- [ ] Global settings in User/Preference.sublime-settings
-    - [ ] Control caching
-    - [ ] Allow mapping color scheme X to tooltip theme Y. Should allow mapping of multiple.
-    - [ ] Allow a user to override default dark and light tooltip theme.
-    - [ ] Global disable
-    - [ ] Debug
+- [x] Global settings in User/Preference.sublime-settings
+    - [x] Control caching
+    - [x] Allow mapping color scheme X to tooltip theme Y. Should allow mapping of multiple.
+    - [x] Allow a user to override default dark and light tooltip theme.
+    - [x] Global disable
+    - [x] Debug
 
-- [ ] Loading CSS themes
+- [x] Loading CSS themes
     - [x] If a plugin directly provides CSS via the API call, it will be used instead of loading any others.
     - [x] Plugins can append additional CSS via the API call.
     - [x] Themes will be first check for mappings and apply a theme mapping if available.
-    - [ ] If mapping css load fails, it will fallback to default color detection of current theme and apply the appropriate dark or light theme.
-    - [ ] If no mapping is defined, it will detect brightness of theme and select a preset dark or light tooltip theme.
-    - [ ] If an override default dark or light theme is provided, it will attempt to use it instead, but if it fails, it will fallback to the defaults.
-    - [ ] If loading of defaults fail, no theme will be provided.
+    - [x] If mapping css load fails, it will fallback to default color detection of current theme and apply the appropriate dark or light theme.
+    - [x] If no mapping is defined, it will detect brightness of theme and select a preset dark or light tooltip theme.
+    - [x] If an override default dark or light theme is provided, it will attempt to use it instead, but if it fails, it will fallback to the defaults.
+    - [x] If loading of defaults fail, no theme will be provided.
 
 - [x] Provide basic ling detection (think Github Flavored Markdown).
 
@@ -208,8 +208,10 @@ Lastly, a pygments theme can be provided for code highlighting.  A couple of twe
 
 - [x] There may not be any other extensions that would be needed, but look into or develop more Python Markdown extensions as necessary.
 
-- [ ] API
+- [x] API
     - [x] Provide a call to generate a popup. It should allow for the disable of markdown, provide access to the parameters of the underlying Sublime popup call.  It should allow for the overriding of the CSS and the appending of additional CSS.
     - [x] Call to get css: comments striped, carriage returns removed, etc.
-    - [ ] Call to clear the cache.
+    - [x] Call to clear the cache.
+
+- [ ] Testing
    
