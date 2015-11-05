@@ -194,7 +194,7 @@ Lastly, a pygments theme can be provided for code highlighting.  A couple of twe
     - [x] If an override default dark or light theme is provided, it will attempt to use it instead, but if it fails, it will fallback to the defaults.
     - [x] If loading of defaults fail, no theme will be provided.
 
-- [x] Provide basic ling detection (think Github Flavored Markdown).
+- [x] Provide basic link detection (think Github Flavored Markdown).
 
 - [x] Enable admonitions extension
 
@@ -210,8 +210,10 @@ Lastly, a pygments theme can be provided for code highlighting.  A couple of twe
 
 - [x] API
     - [x] Provide a call to generate a popup. It should allow for the disable of markdown, provide access to the parameters of the underlying Sublime popup call.  It should allow for the overriding of the CSS and the appending of additional CSS.
+    - [x] Provide a call to update a popup, it should take same parameters as show_popup, but it wont pass any parameters beside content down to the Sublime update call as it takes no other parameters.
+    - [x] Call to hide popup.
     - [x] Call to get css: comments striped, carriage returns removed, etc.
     - [x] Call to clear the cache.
 
-- [ ] Testing
+- [x] Testing
    
